@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="NOVA شركة تنظيف احترافية للمنازل والمكاتب. احسب سعرك فوراً واحجز زيارتك.">
+<title>NOVA | شركة تنظيف احترافية</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>var d=document.documentElement;d.className="js";try{if(sessionStorage.getItem("nv"))d.classList.add("seen");else sessionStorage.setItem("nv","1")}catch(e){}</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div id="splash" aria-hidden="true"><div class="sp-in"><span class="ring"></span><img src="assets/images/logo.png" alt=""><p dir="ltr">Pure. Precise. NOVA.</p></div></div>
+<div id="bar"></div>
+<nav><div class="wrap">
+<a href="#top" aria-label="NOVA"><img src="assets/images/logo.png" alt="NOVA"></a>
+<ul><li><a href="#services">خدماتنا</a></li><li><a href="#how">كيف نشتغل</a></li><li><a href="#about">من نحن</a></li><li><a href="#reviews">آراء العملاء</a></li><li><a href="#faq">الأسئلة</a></li><li><a href="#contact">تواصل معنا</a></li></ul>
+<div class="nav-r"><button type="button" id="lang" class="lang" aria-label="Language">EN</button><a class="btn p" href="#price">احسب سعرك</a></div>
+</div></nav>
+
+<header class="hero" id="top" data-tone="hero"><div class="wrap">
+<div>
+<span class="pill">✦ أول زيارة؟ خصم 15% على التنظيف العميق</span>
+<h1>ارجع لبيتك…<br>وكأنك <span>أول يوم</span> سكنته.</h1>
+<p class="lead">فريق NOVA يتولى التنظيف من أول زاوية لآخر زاوية، بمواد آمنة وعمالة مدرّبة وموعد يناسبك. وإذا ما عجبك الشغل، نعيده لك مجاناً.</p>
+<div class="cta"><a class="btn p" href="#price">اعرف السعر في 10 ثواني</a><a class="btn g" href="#services">شوف خدماتنا</a></div>
+<div class="proof"><div><b>+2,500</b><small>منزل ومكتب نظّفناه</small></div><div><b>4.9/5</b><small>تقييم العملاء</small></div><div><b>100%</b><small>ضمان إعادة مجانية</small></div></div>
+</div>
+<div class="glass pc" id="price">
+<h3>احسب سعر تنظيف بيتك</h3><p class="sub">اختر الطريقة اللي تناسبك. بدون التزام.</p>
+<div class="tabs" role="tablist"><button class="tab on" data-m="rooms" role="tab" aria-selected="true">حسب الغرف</button><button class="tab" data-m="area" role="tab" aria-selected="false">حسب المساحة</button></div>
+<label for="svc">نوع التنظيف</label>
+<select id="svc"><option value="1">تنظيف عادي</option><option value="1.5">تنظيف عميق</option><option value="1.8">بعد التشطيب</option></select>
+<div id="rooms" class="mode">
+<div class="row"><span>غرف النوم</span><div class="stp" data-p="60" data-min="0" data-max="10"><button type="button" aria-label="إنقاص">−</button><output>3</output><button type="button" aria-label="زيادة">+</button></div></div>
+<div class="row"><span>الصالات والمجالس<small>تشمل غرفة الجلوس والطعام</small></span><div class="stp" data-p="80" data-min="0" data-max="6"><button type="button" aria-label="إنقاص">−</button><output>1</output><button type="button" aria-label="زيادة">+</button></div></div>
+<div class="row"><span>دورات المياه</span><div class="stp" data-p="50" data-min="0" data-max="10"><button type="button" aria-label="إنقاص">−</button><output>2</output><button type="button" aria-label="زيادة">+</button></div></div>
+<div class="row"><span>المطبخ</span><div class="stp" data-p="90" data-min="0" data-max="3"><button type="button" aria-label="إنقاص">−</button><output>1</output><button type="button" aria-label="زيادة">+</button></div></div>
+</div>
+<div id="area" class="mode" hidden>
+<div class="chips"><button type="button" class="chip" data-v="90"><b>شقة صغيرة</b>≈ 90 م²</button><button type="button" class="chip on" data-v="150"><b>شقة متوسطة</b>≈ 150 م²</button><button type="button" class="chip" data-v="300"><b>دور أو فيلا صغيرة</b>≈ 300 م²</button><button type="button" class="chip" data-v="450"><b>فيلا كبيرة</b>≈ 450 م²</button></div>
+<label for="m2" class="area"><span>أو حدد المساحة بنفسك</span><b id="mv">150 م²</b></label>
+<input type="range" id="m2" min="40" max="800" step="10" value="150">
+<p class="hint">ما تعرف مساحة بيتك؟ اختر الأقرب لك، أو جرّب الحساب بالغرف.</p>
+</div>
+<div class="res"><small>التقدير المبدئي</small><b id="est">—</b><small>السعر النهائي يتأكد بعد المعاينة</small></div>
+<a class="btn p" id="book" href="#contact" style="width:100%;justify-content:center;margin-top:16px">احجز بهذا السعر</a>
+</div></div></header>
+
+<div class="band" style="--bg:var(--i3)"><div class="wrap"><h2 id="services-t">خدمات تغطي كل زاوية</h2></div></div>
+<section id="services" data-tone="services" style="padding-top:20px"><div class="wrap">
+<p class="sec-sub">اختر الخدمة، وحدد الوقت، والباقي علينا.</p>
+<div class="svx"><div class="svx-list" role="tablist"><button type="button" role="tab" class="on" data-i="0"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg><span>تنظيف المنازل والفلل</span></button><button type="button" role="tab" class="" data-i="1"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M10 21v-5h4v5"/></svg><span>تنظيف المكاتب والشركات</span></button><button type="button" role="tab" class="" data-i="2"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8z"/></svg><span>التنظيف العميق</span></button><button type="button" role="tab" class="" data-i="3"><svg viewBox="0 0 24 24"><path d="M4 20l6-6M14 4l6 6-9 9-6-6z"/></svg><span>بعد التشطيب والتسليم</span></button><button type="button" role="tab" class="" data-i="4"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><span>الأرضيات والسجاد</span></button><button type="button" role="tab" class="" data-i="5"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M5 12h14M9 7h.01"/></svg><span>الواجهات والزجاج</span></button></div><div class="glass svx-view"><div class="pn on" data-i="0"><div class="pn-ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></div><h3>تنظيف المنازل والفلل</h3><p>تنظيف شامل للغرف والمطابخ والحمامات والأرضيات بمواد آمنة على الأطفال والحيوانات الأليفة.</p><ul><li style="--n:0">غرف النوم والمجالس والصالات</li><li style="--n:1">المطابخ ودورات المياه</li><li style="--n:2">الأرضيات والأسطح والمرايا</li><li style="--n:3">ترتيب أخير ورائحة منعشة</li></ul><div class="pn-f"><span>يبدأ من <b>150</b> ر.س</span><a class="btn p" href="#price" data-svc="1">احسب سعر هذه الخدمة</a></div></div><div class="pn" data-i="1"><div class="pn-ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M10 21v-5h4v5"/></svg></div><h3>تنظيف المكاتب والشركات</h3><p>جداول دورية خارج أوقات الدوام، حتى يبدأ فريقك يومه في مكان نظيف ومرتب.</p><ul><li style="--n:0">جداول يومية أو أسبوعية</li><li style="--n:1">خارج أوقات الدوام</li><li style="--n:2">تعقيم الأسطح المشتركة</li><li style="--n:3">ملخص مختصر بعد كل زيارة</li></ul><div class="pn-f"><span>يبدأ من <b>200</b> ر.س</span><a class="btn p" href="#price" data-svc="1">احسب سعر هذه الخدمة</a></div></div><div class="pn" data-i="2"><div class="pn-ic"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8z"/></svg></div><h3>التنظيف العميق</h3><p>إزالة الدهون والجير والبقع المتراكمة اللي ما يوصل لها التنظيف العادي.</p><ul><li style="--n:0">إزالة الدهون والجير</li><li style="--n:1">تنظيف خلف وتحت الأثاث</li><li style="--n:2">تعقيم الأركان والفواصل</li><li style="--n:3">داخل أجهزة المطبخ</li></ul><div class="pn-f"><span>يبدأ من <b>300</b> ر.س</span><a class="btn p" href="#price" data-svc="1.5">احسب سعر هذه الخدمة</a></div></div><div class="pn" data-i="3"><div class="pn-ic"><svg viewBox="0 0 24 24"><path d="M4 20l6-6M14 4l6 6-9 9-6-6z"/></svg></div><h3>بعد التشطيب والتسليم</h3><p>نشيل الغبار ومخلفات البناء ونسلمك المكان جاهز للسكن من أول ليلة.</p><ul><li style="--n:0">إزالة الغبار ومخلفات البناء</li><li style="--n:1">إزالة بقع الدهان والإسمنت</li><li style="--n:2">تلميع الزجاج والأرضيات</li><li style="--n:3">تسليم جاهز للسكن</li></ul><div class="pn-f"><span>يبدأ من <b>400</b> ر.س</span><a class="btn p" href="#price" data-svc="1.8">احسب سعر هذه الخدمة</a></div></div><div class="pn" data-i="4"><div class="pn-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div><h3>الأرضيات والسجاد</h3><p>غسيل وتعقيم وإزالة بقع ورائحة، مع تجفيف سريع.</p><ul><li style="--n:0">غسيل وتعقيم بالبخار</li><li style="--n:1">إزالة البقع والروائح</li><li style="--n:2">تجفيف سريع</li><li style="--n:3">حماية الألياف</li></ul><div class="pn-f"><span>يبدأ من <b>120</b> ر.س</span><a class="btn p" href="#price" data-svc="1">احسب سعر هذه الخدمة</a></div></div><div class="pn" data-i="5"><div class="pn-ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M5 12h14M9 7h.01"/></svg></div><h3>الواجهات والزجاج</h3><p>تنظيف النوافذ والواجهات الزجاجية بلمعان بدون خطوط.</p><ul><li style="--n:0">نوافذ داخلية وخارجية</li><li style="--n:1">واجهات زجاجية</li><li style="--n:2">لمعان بدون خطوط</li><li style="--n:3">معدات أمان للأدوار العالية</li></ul><div class="pn-f"><span>يبدأ من <b>150</b> ر.س</span><a class="btn p" href="#price" data-svc="1">احسب سعر هذه الخدمة</a></div></div></div></div></div></section>
+
+<section class="light" id="how" data-tone="how"><div class="wrap">
+<h2>أربع خطوات وبيتك يلمع</h2><p class="sec-sub">من الحجز للتسليم، بدون مفاجآت.</p>
+<div class="steps"><div class="track"><i></i><em></em></div>
+<div class="step"><h3>احسب وأرسل طلبك</h3><p>حدد الخدمة والمساحة واترك رقمك.</p></div>
+<div class="step"><h3>نأكد الموعد</h3><p>نتواصل معك ونتفق على الوقت والسعر النهائي.</p></div>
+<div class="step"><h3>يوصل الفريق</h3><p>عمالة مدرّبة بزي موحد وأدوات خاصة فيها.</p></div>
+<div class="step"><h3>تفحص وتستلم</h3><p>ما عجبك شي؟ نعيده لك خلال 24 ساعة.</p></div>
+</div></div></section>
+
+<section id="about" data-tone="about"><div class="wrap about">
+<div class="img ba" style="--x:50%"><div class="lay after"></div><div class="lay before"></div><span class="tag t1">قبل</span><span class="tag t2">بعد ✦</span><i class="hdl"><b>⟷</b></i><input type="range" min="0" max="100" value="50" dir="ltr" aria-label="قارن بين قبل وبعد"><div class="glass cap"><b>اسحب لترى الفرق</b></div></div>
+<div>
+<h2>نحن NOVA، وراحتك شغلنا</h2>
+<p class="sec-sub" style="max-width:none;margin-top:16px">بدأنا من فكرة بسيطة: التنظيف المحترف لازم يكون مريح وواضح وبدون إزعاج. نختار موادنا بعناية، وندرّب فريقنا على معايير ثابتة، ونتابع كل طلب حتى تكون راضي تماماً.</p>
+<ul><li>فريق مدرّب ومؤمّن عليه، وتعرف من يدخل بيتك.</li><li>مواد صديقة للبيئة ومناسبة للأسر والأطفال.</li><li>أسعار واضحة من البداية بدون رسوم مخفية.</li><li>ضمان رضا كامل: إعادة مجانية إذا ما وصل لمستواك.</li></ul>
+<div class="stats"><div><b data-to="2500" data-pre="+">0</b><small>منزل ومكتب</small></div><div><b data-to="4.9" data-dec="1">0</b><small>تقييم العملاء</small></div><div><b data-to="24" data-suf="س">0</b><small>ضمان إعادة الشغل</small></div></div>
+</div></div></section>
+
+<section id="reviews" data-tone="reviews" class="rev"><div class="wrap">
+<h2>كلمة عملائنا تكفينا</h2><p class="sec-sub">آراء تجريبية للعرض، استبدلها بآراء عملائك الحقيقيين.</p>
+<div class="tgal">
+<div class="glass tsum"><div class="big">4.9</div><div class="stars">★★★★★</div><small>تقييم العملاء (نموذج)</small>
+<div class="bars"><div><span>النظافة</span><i style="--w:98%"></i></div><div><span>الالتزام بالموعد</span><i style="--w:96%"></i></div><div><span>التعامل</span><i style="--w:99%"></i></div></div>
+<div class="tnav"><button type="button" id="tp" aria-label="السابق">›</button><div class="dots" id="dots"></div><button type="button" id="tn" aria-label="التالي">‹</button></div></div>
+<div class="deck" id="deck" tabindex="0" aria-roledescription="carousel" aria-label="آراء العملاء"><article class="glass tcard" aria-label="رأي أم عبدالله"><span class="qm">“</span><p>وصلوا بالوقت وتركوا الفيلا ولا كأنها مسكونة. التفاصيل الصغيرة فرقت معي.</p><div class="stars">★★★★★</div><div class="who"><span class="av">أ</span><div><b>أم عبدالله</b><small>فيلا · تنظيف عميق</small></div></div></article><article class="glass tcard" aria-label="رأي خالد"><span class="qm">“</span><p>تعاقدنا معهم لتنظيف المكتب أسبوعياً، وصار الفريق ينبهر كل صباح.</p><div class="stars">★★★★★</div><div class="who"><span class="av">خ</span><div><b>خالد</b><small>مكتب · أسبوعي</small></div></div></article><article class="glass tcard" aria-label="رأي نورة"><span class="qm">“</span><p>تنظيف بعد التشطيب كان أسرع وأنظف مما توقعت، والسعر مطابق للتقدير.</p><div class="stars">★★★★★</div><div class="who"><span class="av">ن</span><div><b>نورة</b><small>شقة جديدة · بعد التشطيب</small></div></div></article><article class="glass tcard" aria-label="رأي أبو فهد"><span class="qm">“</span><p>الحاسبة بالغرف سهلت علينا لأننا ما نعرف مساحة البيت. جاء السعر قريب جداً.</p><div class="stars">★★★★★</div><div class="who"><span class="av">ف</span><div><b>أبو فهد</b><small>منزل · تنظيف عادي</small></div></div></article><article class="glass tcard" aria-label="رأي ريم"><span class="qm">“</span><p>احتجتهم قبل عزيمة بيوم واحد، وجهزوا البيت كامل. شكراً من القلب.</p><div class="stars">★★★★★</div><div class="who"><span class="av">ر</span><div><b>ريم</b><small>شقة · قبل الضيوف</small></div></div></article><article class="glass tcard" aria-label="رأي سارة"><span class="qm">“</span><p>مواد برائحة خفيفة وآمنة على الأطفال، والفريق محترم ومرتب.</p><div class="stars">★★★★★</div><div class="who"><span class="av">س</span><div><b>سارة</b><small>فيلا · شهرياً</small></div></div></article></div>
+</div></div></section>
+
+<section id="faq" data-tone="faq"><div class="wrap faq"><div class="fq-l"><h2>أسئلة يسألها الجميع</h2><p class="sec-sub">إجابات سريعة قبل ما تحجز.</p><div class="glass ask"><b>سؤالك ما لقيته؟</b><p>اكتب لنا ونرد عليك بسرعة.</p><a class="btn p" href="#contact">اسألنا مباشرة</a></div></div><div class="acc"><div class="qa"><button type="button" aria-expanded="false"><span>هل المواد آمنة على الأطفال والحيوانات الأليفة؟</span><i></i></button><div class="a"><div><p>نعم، نستخدم مواد صديقة للبيئة برائحة خفيفة، ونتجنب الأبخرة القوية. وإذا عندك حساسية معينة، أخبرنا قبل الزيارة.</p></div></div></div><div class="qa"><button type="button" aria-expanded="false"><span>كم تستغرق الزيارة؟</span><i></i></button><div class="a"><div><p>حسب المساحة ونوع التنظيف. الشقة المتوسطة عادة من 3 إلى 5 ساعات، والفيلا أطول، وفريق أكبر يختصر الوقت.</p></div></div></div><div class="qa"><button type="button" aria-expanded="false"><span>هل لازم أكون موجود في البيت؟</span><i></i></button><div class="a"><div><p>ما يلزم. تقدر تسلمنا المفتاح بالطريقة اللي ترتاح لها، ونرسل لك تحديثاً عند البدء والانتهاء.</p></div></div></div><div class="qa"><button type="button" aria-expanded="false"><span>كيف يُحسب السعر؟</span><i></i></button><div class="a"><div><p>بالغرف أو بالمساحة، حسب اللي يناسبك في الحاسبة. السعر النهائي يتأكد بعد معاينة سريعة بدون رسوم مخفية.</p></div></div></div><div class="qa"><button type="button" aria-expanded="false"><span>وإذا ما عجبني الشغل؟</span><i></i></button><div class="a"><div><p>نعيد لك المنطقة المقصّرة مجاناً خلال 24 ساعة، وهذا وعدنا لكل عميل.</p></div></div></div></div></div></section>
+
+<div class="band cband" style="height:auto;padding:64px 0"><div class="wrap" style="text-align:center">
+<h2>جاهز تجرب الفرق؟</h2><p class="sec-sub" style="margin:10px auto 24px">احجز اليوم واستفد من خصم أول زيارة.</p><a class="btn p" href="#contact">احجز زيارتك</a></div></div>
+
+<section id="contact" data-tone="contact"><div class="wrap">
+<h2>خلّنا نرتب لك موعد</h2><p class="sec-sub">نرد عليك في أقل من ساعة خلال أوقات العمل.</p>
+<div class="cwrap">
+<div class="cinfo">
+<a class="glass ci" href="#"><small>اتصل بنا</small><b>+9660xxxxxxxx</b></a>
+<a class="glass ci" href="#"><small>واتساب</small><b>+9660xxxxxxxx</b></a>
+<a class="glass ci" href="#"><small>البريد الإلكتروني</small><b>novaxxemail@example.com</b></a>
+<div class="glass ci"><small>أوقات العمل</small><b style="direction:rtl">يومياً من 8 صباحاً إلى 10 مساءً</b></div>
+</div>
+<div class="glass form"><div id="f">
+<label>أي خدمة تحتاج؟</label>
+<div class="fchips"><button type="button" class="chip on">تنظيف منزل</button><button type="button" class="chip">تنظيف عميق</button><button type="button" class="chip">بعد التشطيب</button><button type="button" class="chip">مكتب</button></div>
+<label for="n">الاسم</label><input type="text" id="n" placeholder="اسمك الكريم" autocomplete="name">
+<label for="p">رقم الجوال</label><input type="tel" id="p" placeholder="+9660xxxxxxxx" autocomplete="tel">
+<label for="m">تفاصيل الطلب</label><textarea id="m" rows="3" placeholder="المساحة أو عدد الغرف، الحي، الوقت المناسب"></textarea>
+<button type="button" class="btn p" style="margin-top:18px" onclick="send()">أرسل الطلب</button>
+<p class="err" id="err" role="alert"></p></div>
+<div class="done" id="done" hidden><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M14 27l8 8 16-17"/></svg><h3 id="dt">وصلنا طلبك</h3><p>بنتواصل معك قريباً لتأكيد الموعد.</p></div></div>
+</div></div></section>
+
+<footer><div class="wrap">
+<div class="fg">
+<div><img src="assets/images/logo.png" alt="NOVA"><p style="opacity:.75;font-size:.95rem;max-width:300px">نظافة بمعايير احترافية، وراحة بال لك ولأسرتك.</p>
+<div class="tags"><span>Clean</span><span>Fresh</span><span>Trusted</span></div></div>
+<div><h4>روابط سريعة</h4><ul><li><a href="#services">خدماتنا</a></li><li><a href="#how">كيف نشتغل</a></li><li><a href="#about">من نحن</a></li><li><a href="#reviews">آراء العملاء</a></li></ul></div>
+<div><h4>خدماتنا</h4><ul><li>تنظيف المنازل</li><li>تنظيف المكاتب</li><li>التنظيف العميق</li><li>بعد التشطيب</li></ul></div>
+<div><h4>تواصل معنا</h4><ul><li class="ltr">+9660xxxxxxxx</li><li class="ltr">novaxxemail@example.com</li><li>المملكة العربية السعودية</li></ul></div>
+</div>
+<div class="copy"><span>© 2026 NOVA. جميع الحقوق محفوظة.</span><a href="#top" class="up">↑ للأعلى</a><span dir="ltr" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem">Pure. Precise. NOVA.</span></div>
+</div></footer>
+<div id="toast" role="status"></div>
+<a class="faq-btn" href="#faq" aria-label="الأسئلة الشائعة">؟</a>
+
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/extras.js" defer></script>
+</body>
+</html>
